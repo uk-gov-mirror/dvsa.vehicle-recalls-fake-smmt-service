@@ -41,7 +41,7 @@ npm install
 npm start
 ```
 
-It will start express.js app on localhost port 3000
+It will start express.js app on localhost port 3000. You can change the port in localSmmtService.js if you have a conflict.
 
 ##
 ### How to develop
